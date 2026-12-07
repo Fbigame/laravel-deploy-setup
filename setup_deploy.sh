@@ -203,4 +203,8 @@ if [[ "$answer" =~ ^[yY]([eE][sS])?$ ]]; then
     echo "请勿将私钥发送到聊天、提交到仓库或泄露终端记录："
     cat "$login_key"
 fi
+echo
+echo "如果项目工作流要求 DEPLOY_ENABLED，请在 Secrets and variables → Actions → Variables 中"
+echo "添加仓库变量 DEPLOY_ENABLED，值设为 true；确认服务器和上述 Secrets 已配置完成后再开启。"
+echo "变量本身不会触发部署；需要推送代码或手动运行项目工作流。"
 read -r -p "完成或记下以上 GitHub 配置后，按 Enter 退出..."
